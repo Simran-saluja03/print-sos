@@ -31,9 +31,8 @@
     line-height:1.4;
     min-height:100vh;
     background-color:var(--paper);
-    /* notebook paper: ruled lines + red margin */
+    /* notebook paper: ruled lines */
     background-image:
-      linear-gradient(90deg, transparent 38px, var(--margin) 38px, var(--margin) 40px, transparent 40px),
       repeating-linear-gradient(var(--paper) 0 31px, var(--line) 31px 32px);
     overflow-x:hidden;
   }
@@ -54,7 +53,7 @@
   }
 
   /* ---------- layout ---------- */
-  main{position:relative;z-index:1;max-width:640px;margin:0 auto;padding:28px 18px 40px 52px}
+  main{position:relative;z-index:1;max-width:640px;margin:0 auto;padding:28px 18px 40px}
 
   header{text-align:center;margin-bottom:22px}
   .badge{
@@ -161,7 +160,7 @@
 
   @media (max-width:400px){
     body{font-size:18px}
-    main{padding:22px 12px 32px 48px}
+    main{padding:22px 14px 32px}
     .card{padding:28px 14px 16px}
     .avatar{width:64px;height:64px}
     .who{gap:10px}
